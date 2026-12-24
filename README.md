@@ -45,8 +45,6 @@ https://raw.githubusercontent.com/zkilxx/bawan-muse-companion/main/dist/bawan-mu
 最后按实际结果告诉我，哪些功能已验证，哪些已跳过，哪些还需要配置。
 ```
 
-**也可以直接发文件。**  [下载 ZIP](https://raw.githubusercontent.com/zkilxx/bawan-muse-companion/main/dist/bawan-muse-companion-skill.zip)，把它和上面这段话一起发给 Muse，告诉它优先读取附件。
-
 > [!NOTE]
 > 技能包里有搭建说明和面板模板。安装完成后，Muse 会根据你的设定逐项建好空间。语音需要连接 [Fish Audio](https://fish.audio/)，云端备份需要授权 [Google Drive](https://drive.google.com/)。第一次可以先用文字聊天，等角色定下来再选声音。可选的[相处规则](prompts/owner-rules.md)含成人内容，请先阅读，再决定采用哪些条目。
 
