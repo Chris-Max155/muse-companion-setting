@@ -1,5 +1,5 @@
 name: "bawan_muse_companion"
 title: "八万 Muse 伴侣"
-description: "从零搭建一个 Muse 伴侣角色：逐步问清设定，自动注册 Fish Audio，按顺序建好七个面板，应用主人的规则，逐项验收真实联动，最后打招呼。"
+description: "为 Muse 新建或关联伴侣角色。输入名字和参考图后同步本人资料，自动配置 Fish Audio 免费模型，保留文字全文并按需附语音，搭建七个面板，可直接套用附加规则模板。"
 category: "Work and knowledge"
 include_in_prompt: true
