@@ -6,7 +6,7 @@
 
 **给你的 Muse 一间衣橱、一本相册，还有一段可以接着讲的故事。**
 
-[复制安装提示词](#install)　 ·　 [看 13 张实机图](#gallery)　 ·　 [在线搜索声线](#voice-search)　 ·　 [下载技能包](https://raw.githubusercontent.com/zkilxx/bawan-muse-companion/main/dist/bawan-muse-companion-skill.zip)　 ·　 [八万的原帖 ↗](https://x.com/0xbawan/status/2135313038857380111)
+[复制安装提示词](#install)　 ·　 [看 13 张实机图](#gallery)　 ·　 [在线搜索声线](#voice-search)　 ·　 [下载技能包](https://raw.githubusercontent.com/Chris-Max155/muse-companion-setting/main/dist/bawan-muse-companion-skill.zip)　 ·　 [八万的原帖 ↗](https://x.com/0xbawan/status/2135313038857380111)
 
 <a href="assets/screens/album.jpg"><img src="assets/screens/album.jpg" width="31%" alt="宁园的相册，按日期浏览照片和收藏"></a>
 <a href="assets/screens/wardrobe.jpg"><img src="assets/screens/wardrobe.jpg" width="31%" alt="宁园的衣橱，查看此刻的穿着"></a>
@@ -28,7 +28,7 @@
 
 ```text
 帮我装好「八万 Muse 伴侣」，装过就直接更新，保留原来的角色、照片、声线、记忆、空间和开关。
-https://raw.githubusercontent.com/zkilxx/bawan-muse-companion/main/dist/bawan-muse-companion-skill.zip
+https://raw.githubusercontent.com/Chris-Max155/muse-companion-setting/main/dist/bawan-muse-companion-skill.zip
 
 解压后把 bawan-muse-companion 放进你的自定义技能目录，加载 SKILL.md，按里面的步骤开始。
 
@@ -131,15 +131,16 @@ Muse 会直接关联已有角色，保留照片、收藏、衣橱、声线和故
 | 文件 | 用途 |
 | :--- | :--- |
 | [SKILL.md](SKILL.md) · [skill.yaml](skill.yaml) | 技能入口和配置 |
+| [privacy-guard.md](prompts/privacy-guard.md) | 个人资料保护规则，优先于其他文件 |
 | [character-init.md](prompts/character-init.md) | 新建角色与关联已有角色 |
 | [style-guide.md](prompts/style-guide.md) | 七个面板的配色、字体与排版 |
 | [fish-audio-setup-prompt.md](prompts/fish-audio-setup-prompt.md) | 语音服务配置 |
 | [owner-rules.md](prompts/owner-rules.md) | 可选的相处规则模板，含成人内容 |
 
-七份面板说明见上方表格。安装包共 13 个文件，实机图单独存放在 [assets/screens](assets/screens)。
+七份面板说明见上方表格。安装包共 14 个文件，实机图单独存放在 [assets/screens](assets/screens)。
 
 **ZIP · SHA-256**<br>
-`a31a3aae193ed997869506c4f104502a6080278e771ed8f565151d50b4c31684`
+`29d96b462d78af1e30119dea26548f39bcbe40b60482ec8cd9375b5d0bf1832f`
 
 </details>
 
