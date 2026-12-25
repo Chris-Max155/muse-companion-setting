@@ -6,7 +6,7 @@
 
 **给你的 Muse 一间衣橱、一本相册，还有一段可以接着讲的故事。**
 
-[复制安装提示词](#install)　 ·　 [看 13 张实机图](#gallery)　 ·　 [在线搜索声线](#voice-search)　 ·　 [下载技能包](https://raw.githubusercontent.com/zkilxx/bawan-muse-companion/main/dist/bawan-muse-companion-skill.zip)　 ·　 [八万的原帖 ↗](https://x.com/0xbawan/status/2135313038857380111)
+[复制安装提示词](#install)　 ·　 [看 13 张实机图](#gallery)　 ·　 [在线搜索声线](#voice-search)　 ·　 [下载技能包](https://raw.githubusercontent.com/Chris-Max155/muse-companion-setting/main/dist/bawan-muse-companion-skill.zip)　 ·　 [八万的原帖 ↗](https://x.com/0xbawan/status/2135313038857380111)
 
 <a href="assets/screens/album.jpg"><img src="assets/screens/album.jpg" width="31%" alt="宁园的相册，按日期浏览照片和收藏"></a>
 <a href="assets/screens/wardrobe.jpg"><img src="assets/screens/wardrobe.jpg" width="31%" alt="宁园的衣橱，查看此刻的穿着"></a>
@@ -28,7 +28,7 @@
 
 ```text
 帮我装好「八万 Muse 伴侣」，装过就直接更新，保留原来的角色、照片、声线、记忆、空间和开关。
-https://raw.githubusercontent.com/zkilxx/bawan-muse-companion/main/dist/bawan-muse-companion-skill.zip
+https://raw.githubusercontent.com/Chris-Max155/muse-companion-setting/main/dist/bawan-muse-companion-skill.zip
 
 解压后把 bawan-muse-companion 放进你的自定义技能目录，加载 SKILL.md，按里面的步骤开始。
 
