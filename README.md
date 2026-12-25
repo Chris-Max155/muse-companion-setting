@@ -1,5 +1,5 @@
 > **原作出處**
-> 本 repo 是 fork(複製)自 [zkilxx/bawan-muse-companion](https://github.com/zkilxx/bawan-muse-companion)。原作品署名：八萬（[原帖](https://x.com/0xbawan/status/2135313038857380111)）。本 fork 有自行修改。
+> muse-companion-setting 是引用自 [zkilxx/bawan-muse-companion](https://github.com/zkilxx/bawan-muse-companion)（原作者 GitHub 帳號：zkilxx，原始專案名稱：bawan-muse-companion）。原作品署名：八萬（[原帖](https://x.com/0xbawan/status/2135313038857380111)）。本 fork 有自行修改。
 
 <div align="center">
 
