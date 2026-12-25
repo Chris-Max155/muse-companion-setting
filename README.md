@@ -1,3 +1,6 @@
+> **原作出處**
+> 本 repo 是 fork(複製)自 [zkilxx/bawan-muse-companion](https://github.com/zkilxx/bawan-muse-companion)。原作品署名：八萬（[原帖](https://x.com/0xbawan/status/2135313038857380111)）。本 fork 有自行修改。
+
 <div align="center">
 
 <sub>八 万 出 品　 ·　 B A W A N　 /　 M U S E　 C O M P A N I O N</sub>
