@@ -131,15 +131,16 @@ Muse 会直接关联已有角色，保留照片、收藏、衣橱、声线和故
 | 文件 | 用途 |
 | :--- | :--- |
 | [SKILL.md](SKILL.md) · [skill.yaml](skill.yaml) | 技能入口和配置 |
+| [privacy-guard.md](prompts/privacy-guard.md) | 个人资料保护规则，优先于其他文件 |
 | [character-init.md](prompts/character-init.md) | 新建角色与关联已有角色 |
 | [style-guide.md](prompts/style-guide.md) | 七个面板的配色、字体与排版 |
 | [fish-audio-setup-prompt.md](prompts/fish-audio-setup-prompt.md) | 语音服务配置 |
 | [owner-rules.md](prompts/owner-rules.md) | 可选的相处规则模板，含成人内容 |
 
-七份面板说明见上方表格。安装包共 13 个文件，实机图单独存放在 [assets/screens](assets/screens)。
+七份面板说明见上方表格。安装包共 14 个文件，实机图单独存放在 [assets/screens](assets/screens)。
 
 **ZIP · SHA-256**<br>
-`d029a3e67177f4d9299e107b0805ffd8acb881f6f879724163b573d43e1c008a`
+`29d96b462d78af1e30119dea26548f39bcbe40b60482ec8cd9375b5d0bf1832f`
 
 </details>
 
