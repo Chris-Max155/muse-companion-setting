@@ -139,7 +139,7 @@ Muse 会直接关联已有角色，保留照片、收藏、衣橱、声线和故
 七份面板说明见上方表格。安装包共 13 个文件，实机图单独存放在 [assets/screens](assets/screens)。
 
 **ZIP · SHA-256**<br>
-`a31a3aae193ed997869506c4f104502a6080278e771ed8f565151d50b4c31684`
+`d029a3e67177f4d9299e107b0805ffd8acb881f6f879724163b573d43e1c008a`
 
 </details>
 
